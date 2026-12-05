@@ -1,0 +1,425 @@
+/* ============================================
+   THEME: NAVY & MAROON — ELEGAN PROFESIONAL
+   ============================================ */
+
+:root {
+  --navy:        #0f2742;
+  --navy-dark:   #091a2e;
+  --navy-light:  #1b3a5c;
+  --maroon:      #7a1f2b;
+  --maroon-dark: #5c1420;
+  --gold:        #c9a227;
+  --cream:       #f7f4ee;
+  --ink:         #1d2530;
+  --muted:       #6b7683;
+}
+
+* {
+  font-family: 'Segoe UI', 'Helvetica Neue', Tahoma, sans-serif;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  letter-spacing: 0.2px;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar.bg-primary,
+.navbar.navbar-dark {
+  background: linear-gradient(90deg, var(--navy) 0%, var(--navy-light) 100%) !important;
+  border-bottom: 3px solid var(--maroon);
+  box-shadow: 0 2px 12px rgba(9, 26, 46, 0.25);
+}
+
+.navbar-brand {
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  background:
+    linear-gradient(135deg, rgba(15, 39, 66, 0.96) 0%, rgba(122, 31, 43, 0.92) 100%),
+    radial-gradient(circle at top right, var(--navy-light), transparent 60%);
+  min-height: 62vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 2px,
+      transparent 2px,
+      transparent 14px
+    );
+  pointer-events: none;
+}
+
+.hero h1 {
+  letter-spacing: 1px;
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.35);
+}
+
+.hero p.lead {
+  color: #e7e2d6;
+  font-weight: 300;
+}
+
+/* ---------- TOMBOL UTAMA ---------- */
+.btn-warning {
+  background: linear-gradient(135deg, var(--maroon) 0%, var(--maroon-dark) 100%);
+  border: none;
+  color: #fff !important;
+  letter-spacing: 1.5px;
+  box-shadow: 0 6px 18px rgba(122, 31, 43, 0.4);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn-warning:hover {
+  background: linear-gradient(135deg, var(--maroon-dark) 0%, var(--maroon) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(122, 31, 43, 0.55);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  border: none;
+  letter-spacing: 0.6px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--navy-light) 0%, var(--navy) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 39, 66, 0.4);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #1f6b4a 0%, #14503a 100%);
+  border: none;
+}
+
+.btn-secondary {
+  background: #5a6572;
+  border: none;
+}
+
+.btn-outline-light {
+  border: 1.5px solid rgba(255, 255, 255, 0.65);
+  letter-spacing: 0.6px;
+}
+
+.btn-outline-light:hover {
+  background: var(--maroon);
+  border-color: var(--maroon);
+}
+
+/* ---------- CARD ---------- */
+.card {
+  border-radius: 14px;
+  border: 1px solid rgba(15, 39, 66, 0.08);
+  background: #fff;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(15, 39, 66, 0.14) !important;
+}
+
+.card h3.text-primary,
+.card .text-primary {
+  color: var(--maroon) !important;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.card-title {
+  letter-spacing: 1.5px;
+}
+
+/* garis aksen di atas card */
+.card::before {
+  content: "";
+  display: block;
+  height: 4px;
+  background: linear-gradient(90deg, var(--navy), var(--maroon));
+  border-radius: 14px 14px 0 0;
+  margin: -1px -1px 0 -1px;
+}
+
+/* ---------- JUDUL SECTION ---------- */
+h2 {
+  color: var(--navy);
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--maroon), var(--gold));
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* ---------- SECTION TENTANG ---------- */
+.bg-light {
+  background: linear-gradient(180deg, #efeae0 0%, #f7f4ee 100%) !important;
+  border-top: 1px solid rgba(15, 39, 66, 0.06);
+  border-bottom: 1px solid rgba(15, 39, 66, 0.06);
+}
+
+/* ---------- FORM ---------- */
+.form-label {
+  font-weight: 600;
+  color: var(--navy);
+  font-size: 0.92rem;
+  letter-spacing: 0.3px;
+}
+
+.form-control, .form-select {
+  border: 1.5px solid #d6dbe2;
+  border-radius: 9px;
+  padding: 0.65rem 0.9rem;
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--navy-light);
+  box-shadow: 0 0 0 0.22rem rgba(27, 58, 92, 0.16);
+}
+
+.form-control.is-valid, .form-select.is-valid {
+  border-color: #1f6b4a;
+}
+
+.form-control.is-invalid, .form-select.is-invalid {
+  border-color: var(--maroon);
+}
+
+.invalid-feedback {
+  color: var(--maroon);
+  font-weight: 500;
+}
+
+.form-check-input:checked {
+  background-color: var(--maroon);
+  border-color: var(--maroon);
+}
+
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(122, 31, 43, 0.2);
+}
+
+/* ---------- MODAL ---------- */
+.modal-header.bg-primary {
+  background: linear-gradient(90deg, var(--navy) 0%, var(--maroon) 100%) !important;
+  border-bottom: none;
+  letter-spacing: 0.5px;
+}
+
+.modal-content {
+  border-radius: 14px;
+  border: none;
+  box-shadow: 0 20px 60px rgba(9, 26, 46, 0.35);
+  overflow: hidden;
+}
+
+.modal-body table th {
+  color: var(--navy);
+  width: 32%;
+  background: #f3f1ec;
+  font-weight: 600;
+}
+
+/* ---------- ALERT ---------- */
+.alert {
+  border-radius: 10px;
+  border: none;
+  letter-spacing: 0.2px;
+}
+
+.alert-danger {
+  background: rgba(122, 31, 43, 0.1);
+  color: var(--maroon-dark);
+  border-left: 4px solid var(--maroon);
+}
+
+.alert-info {
+  background: rgba(15, 39, 66, 0.08);
+  color: var(--navy);
+  border-left: 4px solid var(--navy);
+}
+
+.alert-success {
+  background: rgba(31, 107, 74, 0.1);
+  color: #14503a;
+  border-left: 4px solid #1f6b4a;
+}
+
+/* ---------- TABLE ---------- */
+.table th {
+  background: #f3f1ec;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.table-bordered {
+  border-color: rgba(15, 39, 66, 0.12);
+}
+
+/* ---------- BADGE ---------- */
+.badge.bg-primary {
+  background: var(--maroon) !important;
+  letter-spacing: 1px;
+  padding: 0.5em 1em;
+  border-radius: 6px;
+}
+
+/* ---------- FOOTER ---------- */
+footer.bg-primary {
+  background: linear-gradient(90deg, var(--navy) 0%, var(--navy-dark) 100%) !important;
+  border-top: 3px solid var(--maroon);
+  letter-spacing: 0.5px;
+}
+
+/* ---------- HASIL PAGE ---------- */
+.card.shadow-lg .card-body > div[style*="font-size: 60px"] {
+  color: #1f6b4a;
+}
+
+h2.text-success {
+  color: #1f6b4a !important;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 576px) {
+  .hero {
+    min-height: 55vh;
+    padding: 2rem 0;
+  }
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+  .card-body {
+    padding: 1.5rem 1rem;
+  }
+}
+/* ============================================
+   TAMBAHAN: STYLING UNTUK CETAK / PDF
+   ============================================ */
+
+@media print {
+  /* 1. Sembunyikan elemen yang gak perlu dicetak */
+  .d-print-none,
+  .navbar,
+  footer,
+  .btn {
+    display: none !important;
+  }
+
+  /* 2. Munculkan elemen khusus print */
+  .d-print-block {
+    display: block !important;
+  }
+
+  /* 3. Reset background & warna dasar biar hemat tinta */
+  body {
+    background-color: #fff !important;
+    color: #000 !important;
+    font-size: 14px;
+  }
+
+  .container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* 4. Card ilangin shadow dan border biar kaya kertas beneran */
+  .card {
+    box-shadow: none !important;
+    border: none !important;
+  }
+  .card-body {
+    padding: 0 !important;
+  }
+
+  /* 5. Tabel lebih tegas */
+  .table-bordered {
+    border-color: #000 !important;
+  }
+  .table-bordered th, 
+  .table-bordered td {
+    border: 1px solid #000 !important;
+    padding: 8px !important;
+  }
+  .table th {
+    background-color: #f2f2f2 !important;
+    -webkit-print-color-adjust: exact;
+    color: #000 !important;
+  }
+
+  /* 6. Badge jurusan tetap kelihatan jelas */
+  .badge {
+    background-color: #000 !important;
+    color: #fff !important;
+    border: 1px solid #000;
+    -webkit-print-color-adjust: exact;
+  }
+
+  /* 7. Atur ukuran kertas (A4) */
+  @page {
+    size: A4;
+    margin: 2cm;
+  }
+}
+/* ============================================
+   ANIMASI IKON STATUS (HASIL PENDAFTARAN)
+   ============================================ */
+
+.status-icon {
+  color: #1f6b4a; /* Warna hijau gelap elegan, nyatu sama tema */
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Efek animasi pop saat halaman dibuka */
+  animation: popIn 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+/* Keyframes animasinya */
+@keyframes popIn {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Biar pas di-print tetep rapi (ikon gak usah muncul) */
+@media print {
+  .status-icon {
+    display: none !important;
+  }
+}
